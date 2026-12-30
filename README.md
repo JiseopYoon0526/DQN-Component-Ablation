@@ -4,7 +4,9 @@ DQN의 주요 구성 요소(Replay Buffer, Target Network, Learning Rate, epsilo
 
 ## 실험 환경
 환경: CartPole-v1(Gymnasium)
+
 알고리즘: DQN
+
 라이브러리: gymnasium, torch, numpy
 
 ## 실험 내용
