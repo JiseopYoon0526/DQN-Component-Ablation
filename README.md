@@ -19,4 +19,4 @@ DQN의 주요 구성 요소(Replay Buffer, Target Network, Learning Rate, epsilo
 - epsilon decay 속도 변화 (0.998/0.995/0.99)
 
 ## 실험 결과
-DQN Component Experiment.ipynb 참조
+DQN_Component_Experiment.ipynb 참조
