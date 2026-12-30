@@ -1,6 +1,6 @@
 # DQN Component Ablation Experiments
 
-DQN의 주요 구성 요소(Replay Buffer, Target Network, Learning Rate, epsilon decay)가 학습에 미치는 영향 실험
+DQN의 주요 구성 요소(Replay Buffer, Target Network, Learning Rate, epsilon greedy)가 학습에 미치는 영향 실험
 
 ## 실험 환경
 환경: CartPole-v1(Gymnasium)
